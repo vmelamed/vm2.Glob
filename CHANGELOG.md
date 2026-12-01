@@ -1,5 +1,14 @@
 # Changelog
 
+## v3.2.2-preview.8 - 2026-12-01
+
+### Internal
+
+- diff-shared
+- update CLOUDE.md
+- diff-shared
+- diff-share and update lock-files
+
 ## v3.2.2-preview.7 - 2026-10-25
 
 ### Fixed
