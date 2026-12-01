@@ -41,8 +41,8 @@ DevOps changes only.
 
 ### Internal
 
-- promote to stable v3.2.1 [skip ci]
-- update changelog for v3.2.1 [skip ci]
+- promote to stable v3.2.1
+- update changelog for v3.2.1
 - update NuGet package versions in Directory.Packages.props
 
 ## v3.2.1 - 2026-10-05
@@ -66,17 +66,17 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.2.0 [skip ci]
-- update changelog for v3.2.0 [skip ci]
-- update action override for .gitignore to 'ask to merge' [skip ci]
-- enhance conventions for instance and extension methods [skip ci]
-- update conventions to include interface honesty and AI co-authorship guidelines [skip ci]
-- enhance conventions for AI coding assistants and testing requirements [skip ci]
+- promote to stable v3.2.0
+- update changelog for v3.2.0
+- update action override for .gitignore to 'ask to merge'
+- enhance conventions for instance and extension methods
+- update conventions to include interface honesty and AI co-authorship guidelines
+- enhance conventions for AI coding assistants and testing requirements
 - Update package dependencies to version 10.0.10 for Microsoft.Extensions.* and related libraries; upgrade Microsoft.Testing.Extensions to version 2.3.3; adjust System.IO.Hashing to version 10.0.10; ensure compatibility across all transitive dependencies.
 - remove unused package-projects-len output from workflows
 - update package versions for System.CommandLine, Microsoft.Testing.Extensions.CodeCoverage, NSubstitute, and vm2.TestUtilities
 - drop UTF-8 BOM from *.cs files; standardize on charset = utf-8
-- update changelog for v3.2.1-preview.1 [skip ci]
+- update changelog for v3.2.1-preview.1
 
 ## v3.2.1-preview.1 - 2026-10-05
 
@@ -89,12 +89,12 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.2.0 [skip ci]
-- update changelog for v3.2.0 [skip ci]
-- update action override for .gitignore to 'ask to merge' [skip ci]
-- enhance conventions for instance and extension methods [skip ci]
-- update conventions to include interface honesty and AI co-authorship guidelines [skip ci]
-- enhance conventions for AI coding assistants and testing requirements [skip ci]
+- promote to stable v3.2.0
+- update changelog for v3.2.0
+- update action override for .gitignore to 'ask to merge'
+- enhance conventions for instance and extension methods
+- update conventions to include interface honesty and AI co-authorship guidelines
+- enhance conventions for AI coding assistants and testing requirements
 - Update package dependencies to version 10.0.10 for Microsoft.Extensions.* and related libraries; upgrade Microsoft.Testing.Extensions to version 2.3.3; adjust System.IO.Hashing to version 10.0.10; ensure compatibility across all transitive dependencies.
 - remove unused package-projects-len output from workflows
 - update package versions for System.CommandLine, Microsoft.Testing.Extensions.CodeCoverage, NSubstitute, and vm2.TestUtilities
@@ -108,8 +108,8 @@ See prereleases below.
 
 ### Internal
 
-- change `.github/copilot-instructions.md` to refer to both `CONVENTIONS.md` AND to `../CLAUDE.md` [skip ci]
-- update conventions to include `<Using Include="..." />` for implicit usings in project files [skip ci]
+- change `.github/copilot-instructions.md` to refer to both `CONVENTIONS.md` AND to `../CLAUDE.md`
+- update conventions to include `<Using Include="..." />` for implicit usings in project files
 - update Copilot instructions for vm2.Glob and improve comments in BenchmarkBase.cs
 
 ## v3.2.0-preview.1 - 2026-06-26
@@ -120,12 +120,12 @@ See prereleases below.
 
 ### Fixed
 
-- update conventions for async handling and error management [skip ci]
+- update conventions for async handling and error management
 - recreate benchmark glob enumerators per invocation
 
 ### Internal
 
-- sync, no code changes [skip ci]
+- sync, no code changes
 - Bump the minor-and-patch group with 3 updates
 - sync CONVENTIONS.md
 - update dependencies
@@ -140,8 +140,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v3.1.1 [skip ci]
-- update changelog for v3.1.1 [skip ci]
+- promote to stable v3.1.1
+- update changelog for v3.1.1
 - update cache-pattern description for clarity
 
 ## v3.1.1 - 2026-06-11
@@ -159,14 +159,14 @@ See prereleases below.
 - standardize operations per invoke in benchmarks and update .gitignore
 - update vm2.TestUtilities to version 2.1.1
 - rename variables `a` with `suppressOptimizationDiscard` in benchmark tests
-- changed comments and UI for clarity [skip ci]
+- changed comments and UI for clarity
 
 ## v3.1.1-preview.1 - 2026-06-09
 
 ### Internal
 
-- promote to stable v3.1.0 [skip ci]
-- update changelog for v3.1.0 [skip ci]
+- promote to stable v3.1.0
+- update changelog for v3.1.0
 - update dependencies
 
 ## v3.1.0 - 2026-06-09
@@ -191,12 +191,12 @@ See prereleases below.
 
 ### Added
 
-- add max generation collection thresholds to CI environment variables [skip ci]
+- add max generation collection thresholds to CI environment variables
 
 ### Internal
 
-- promote to stable v3.0.1 [skip ci]
-- update changelog for v3.0.1 [skip ci]
+- promote to stable v3.0.1
+- update changelog for v3.0.1
 - Bump the minor-and-patch group with 1 update
 - update vm2.TestUtilities to version 2.1.0
 - update vm2.TestUtilities to version 2.1.0
@@ -211,8 +211,8 @@ See prereleases below.
 
 - update .gitattributes for consistent line endings and add AOT guidelines to conventions
 - update dependencies in lock files
-- clarify comment in .gitattributes for text file normalization [skip ci]
-- streamline the dev. environment for multi-OS/multi-IDE and for consistent configuration of AI [skip ci]
+- clarify comment in .gitattributes for text file normalization
+- streamline the dev. environment for multi-OS/multi-IDE and for consistent configuration of AI
 - correct AoT enablement in v3.0.0-preview.1 section
 - update commit prefix for git-cliff to include 'tests' and adjust documentation
 - remove trailing newline from file header template
@@ -222,7 +222,7 @@ See prereleases below.
 - diff-shared.sh
 - change "test/" to "tests/"
 - update dependencies
-- update changelog for v3.0.0 [skip ci]
+- update changelog for v3.0.0
 
 ## v3.0.0 - 2026-05-29
 
@@ -246,8 +246,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.1.1 [skip ci]
-- update changelog for v2.1.1 [skip ci]
+- promote to stable v2.1.1
+- update changelog for v2.1.1
 - fix typos in conventions and CI warning message
 
 ## v2.1.1 - 2026-05-21
@@ -258,8 +258,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.1.0 [skip ci]
-- update changelog for v2.1.0 [skip ci]
+- promote to stable v2.1.0
+- update changelog for v2.1.0
 - sync with diff-shared.sh
 - update vm2.TestUtilities to version 1.5.1
 - update vm2.TestUtilities to version 1.5.1 in package locks
@@ -273,7 +273,7 @@ See prereleases below.
 
 ### Added
 
-- add telemetry opt-out and first-time experience skip for .NET CLI [skip ci]
+- add telemetry opt-out and first-time experience skip for .NET CLI
 - add NSubstitute package references to test projects
 
 ### Fixed
@@ -282,7 +282,7 @@ See prereleases below.
 
 ### Internal
 
-- sync with diff-shared [skip ci]
+- sync with diff-shared
 - Bump the minor-and-patch group with 15 updates
 - update project dependencies and configurations
 - update package dependencies and add Copilot guidance
@@ -292,8 +292,8 @@ See prereleases below.
 
 ### Internal
 
-- promote to stable v2.0.2 [skip ci]
-- update changelog for v2.0.2 [skip ci]
+- promote to stable v2.0.2
+- update changelog for v2.0.2
 
 ## v2.0.2 - 2026-04-30
 
@@ -324,7 +324,7 @@ See prereleases below.
 
 ### Internal
 
-- clean-up changelog formatting [skip ci]
+- clean-up changelog formatting
 
 ## v2.0.2-preview.2 - 2026-04-22
 
@@ -406,7 +406,7 @@ See prereleases below.
 
 ### Internal
 
-- update package versions in packages.lock.json and global.json to 10.0.5 [skip ci]
+- update package versions in packages.lock.json and global.json to 10.0.5
 - diff-shared
 
 ## v2.0.1-preview.1 - 2026-03-25
