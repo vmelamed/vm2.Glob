@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.2.3-preview.3 - 2026-12-07
+
+### Internal
+
+- add warning that 'global.json' must not contain comments or trailing commas.
+
 ## v3.2.3-preview.2 - 2026-12-05
 
 ### Fixed
