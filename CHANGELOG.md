@@ -1,5 +1,11 @@
 # Changelog
 
+## v3.2.3-preview.4 - 2026-12-20
+
+### Internal
+
+- sync the shared files with vm2.Templates
+
 ## v3.2.3-preview.3 - 2026-12-07
 
 ### Internal
